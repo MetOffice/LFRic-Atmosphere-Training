@@ -71,7 +71,7 @@ Each tile calculates its own fluxes of heat, moisture and momentum, reflecting t
    <https://jules.jchmr.org/sites/default/files/2023-06/jules-model-description.png>`_.
 
 Why does JULES matter for LFRic Atmosphere?
-------------------------------------------
+-------------------------------------------
 
 JULES provides the evolving land surface conditions and surface fluxes needed by LFRic Atmosphere. For example, soil moisture influences how available energy is divided between evaporation and surface heating. This affects near-surface temperature and
 humidity, which can subsequently influence atmospheric processes. Similarly, changes in snow cover or vegetation can alter the surface reflectivity (albedo), affecting the amount of solar radiation absorbed by the land.
@@ -93,12 +93,8 @@ The JULES model description papers provide the scientific background:
 
 See also:
 
-* H. S. Rumbold et al. (2023), `Assessing methods for representing soil
-  heterogeneity through a flexible approach within the Joint UK Land
-  Environment Simulator (JULES) at version 3.4.1
-  <https://gmd.copernicus.org/articles/16/1875/2023/>`_ section 2.1 for
-  further scheme description.
-
+* Rumbold et al. (2023) [Rumbold_et_al_2023]_, section 2.1, for further scheme
+  description.
 
 The `JULES user documentation <https://metoffice.github.io/jules/latest/>`_ and
 `JULES external website <http://jules.jchmr.org/>`_ provide further details.
