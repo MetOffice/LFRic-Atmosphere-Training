@@ -71,12 +71,10 @@ Further resources
 
 The JULES model description papers provide the scientific background:
 
-* M. J. Best et al. (2011), `The Joint UK Land Environment Simulator (JULES),
-        model description, Part 1: energy and water fluxes
-        <https://doi.org/10.5194/gmd-4-677-2011>`_.
-* D. B. Clark et al. (2011), `The Joint UK Land Environment Simulator (JULES),
-        model description, Part 2: carbon fluxes and vegetation
-        <https://doi.org/10.5194/gmd-4-701-2011>`_.
+* Best et al. (2011) [Best_et_al_2011]_, model description Part 1: energy and
+  water fluxes.
+* Clark et al. (2011) [Clark_et_al_2011]_, model description Part 2: carbon
+  fluxes and vegetation dynamics.
 
 See also:
 
