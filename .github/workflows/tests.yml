@@ -36,7 +36,7 @@ jobs:
           uv sync --extra dev
 
       - name: Lint Restructured Text
-        run: uv run doc8 source/
+        run: uv run doc8
 
       - name: Test documentation building
         run: |
