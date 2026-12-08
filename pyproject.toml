@@ -3,6 +3,7 @@ py-modules = []
 
 [tool.doc8]
 ignore = ["D000"]
+paths = ["source"]
 
 [project]
 name = "lfric-atmosphere-training"
