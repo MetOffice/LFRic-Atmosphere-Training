@@ -134,16 +134,18 @@ def setup(app: Sphinx) -> dict[str, str | bool]:
 # -- layout -----------------------------------------------------------------
 # https://pydata-sphinx-theme.readthedocs.io/en/stable/user_guide/layout.html#
 
-# Hide the link which shows the rst markup
-html_show_sourcelink = False
+# Enable the rst source link, displayed in the header below.
+html_show_sourcelink = True
 
 html_theme_options = {
     "navigation_with_keys": True,
     "use_edit_page_button": True,
-    # Keep the header minimal: branding + utilities only.
+    # Keep page source links in the header rather than the right sidebar.
     "navbar_start": ["navbar-logo"],
     "navbar_center": [],
-    "navbar_end": ["search-button", "theme-switcher"],
+    "navbar_end": [
+        "edit-this-page", "search-button", "theme-switcher",
+    ],
     # Expand navigation in the left sidebar so top-level sections are visible.
     "show_nav_level": 3,
     # Keep section trees visible in the sidebar (collapsible), instead of
@@ -157,19 +159,25 @@ html_theme_options = {
     "secondary_sidebar_items": [],
 }
 
+
 html_sidebars = {
     # Use a global site navigation tree on the left for all pages.
     "**": ["globaltoc.html"],
     "index": []
 }
 
-# Provides the Edit on GitHub link in the generated docs.
+# Use GitHub's public source view instead of its sign-in-required edit view.
 html_context = {
     "display_github": True,
     "github_user": "MetOffice",
     "github_repo": "LFRic-Atmosphere-Training",
     "github_version": "main",
-    "doc_path": "source"
+    "doc_path": "source",
+    "edit_page_provider_name": "GitHub",
+    "edit_page_url_template": (
+        "{{ github_url }}/{{ github_user }}/{{ github_repo }}"
+        "/blob/{{ github_version }}/{{ doc_path }}{{ file_name }}"
+    ),
 }
 
 # -- Options for HTML output -------------------------------------------------

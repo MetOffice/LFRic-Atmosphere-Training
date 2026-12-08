@@ -1,0 +1,8 @@
+{% if sourcename is defined and theme_use_edit_page_button == true and page_source_suffix %}
+  <a class="nav-link pst-navbar-icon"
+     href="{{ get_edit_provider_and_url()[1]|e }}"
+     title="{{ _('View source on GitHub') }}"
+     aria-label="{{ _('View source on GitHub') }}">
+    <i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
+  </a>
+{% endif %}
