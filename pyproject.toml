@@ -35,7 +35,7 @@ notebooks = [
   "trame-vuetify",
   "jupyter-server-proxy",
   "matplotlib",
-  "jupytext==1.19.7",
+  "jupytext==1.19.8",
   "esmf-regrid",
   "numpy<3",
 ]
